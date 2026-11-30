@@ -638,12 +638,13 @@ const AXIS_SPECTRA: [AxisSpectrum; 228] = [
     // Ornaments
     AxisSpectrum("Kitchy Ornament", "Tasteful Ornament"),
     AxisSpectrum("Modern", "Retro"),
-    // Shopping
-    AxisSpectrum("", ""),
-    AxisSpectrum("", ""),
+    // More Personality
+    AxisSpectrum("More of a Giver", "More of a Receiver"),
+    AxisSpectrum("More talkative", "Less talkative"),
     // High bar / Low bar
 
-    // AxisSpectrum("Best made ahead of time", "Best made fresh"),
+    // AxisSpectrum("Insufficient", "Excessive"),
+    // love languages
 
     // trivia
     // AxisSpectrum("Extraneous Detail", "Useful to Know"),
