@@ -215,7 +215,7 @@ fn arrow_image_node(image_index: usize) -> impl Scene {
     }
 }
 
-const AXIS_SPECTRA: [AxisSpectrum; 228] = [
+const AXIS_SPECTRA: [AxisSpectrum; 232] = [
     // Seasons
     AxisSpectrum("Springy", "Summery"),
     AxisSpectrum("Autumnal", "Wintry"),
@@ -641,7 +641,15 @@ const AXIS_SPECTRA: [AxisSpectrum; 228] = [
     // More Personality
     AxisSpectrum("More of a Giver", "More of a Receiver"),
     AxisSpectrum("More talkative", "Less talkative"),
+    // Advent Calendars
+    AxisSpectrum("Lame Advent Calendar", "Fun Advent Calendar"),
+    AxisSpectrum("Pricey", "Cheap"),
+    // Home Alone
+    AxisSpectrum("Easily overcome", "May kill you"),
+    AxisSpectrum("Home Alone House Trap", "Actual Home Security"),
     // High bar / Low bar
+
+    // AxisSpectrum("Grinch", "Scrooge"),
 
     // AxisSpectrum("Insufficient", "Excessive"),
     // love languages
