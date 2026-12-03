@@ -215,7 +215,7 @@ fn arrow_image_node(image_index: usize) -> impl Scene {
     }
 }
 
-const AXIS_SPECTRA: [AxisSpectrum; 232] = [
+const AXIS_SPECTRA: [AxisSpectrum; 236] = [
     // Seasons
     AxisSpectrum("Springy", "Summery"),
     AxisSpectrum("Autumnal", "Wintry"),
@@ -647,6 +647,16 @@ const AXIS_SPECTRA: [AxisSpectrum; 232] = [
     // Home Alone
     AxisSpectrum("Easily overcome", "May kill you"),
     AxisSpectrum("Home Alone House Trap", "Actual Home Security"),
+    // Christmas Songs
+    AxisSpectrum("Deep Cut Christmas Song", "Classic Christmas Song"),
+    AxisSpectrum("Clue Giver Likes", "Clue Giver Dislikes"),
+    // Music Idols
+    AxisSpectrum("Great Vocalist", "Great Visual"),
+    AxisSpectrum("Great Dancer", " Great Stage Presence / Charm"),
+    //
+    // Christmas Cookies
+    // AxisSpectrum("", "Favorite Holiday Cookie"),
+    // AxisSpectrum("Soft", "Crisp"),
     // High bar / Low bar
 
     // AxisSpectrum("Grinch", "Scrooge"),
