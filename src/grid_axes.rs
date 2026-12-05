@@ -215,7 +215,7 @@ fn arrow_image_node(image_index: usize) -> impl Scene {
     }
 }
 
-const AXIS_SPECTRA: [AxisSpectrum; 236] = [
+const AXIS_SPECTRA: [AxisSpectrum; 240] = [
     // Seasons
     AxisSpectrum("Springy", "Summery"),
     AxisSpectrum("Autumnal", "Wintry"),
@@ -653,6 +653,12 @@ const AXIS_SPECTRA: [AxisSpectrum; 236] = [
     // Music Idols
     AxisSpectrum("Great Vocalist", "Great Visual"),
     AxisSpectrum("Great Dancer", " Great Stage Presence / Charm"),
+    // Passwords
+    AxisSpectrum("Weak Password", "Strong Password"),
+    AxisSpectrum("Funny Password", "Clever Password"),
+    // More Occupations
+    AxisSpectrum("Job", "Hobby"),
+    AxisSpectrum("Requires Precision", " Can Eyeball or Estimate"),
     //
     // Christmas Cookies
     // AxisSpectrum("", "Favorite Holiday Cookie"),
