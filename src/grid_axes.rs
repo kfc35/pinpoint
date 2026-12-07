@@ -215,7 +215,7 @@ fn arrow_image_node(image_index: usize) -> impl Scene {
     }
 }
 
-const AXIS_SPECTRA: [AxisSpectrum; 240] = [
+const AXIS_SPECTRA: [AxisSpectrum; 244] = [
     // Seasons
     AxisSpectrum("Springy", "Summery"),
     AxisSpectrum("Autumnal", "Wintry"),
@@ -659,13 +659,17 @@ const AXIS_SPECTRA: [AxisSpectrum; 240] = [
     // More Occupations
     AxisSpectrum("Job", "Hobby"),
     AxisSpectrum("Requires Precision", " Can Eyeball or Estimate"),
+    // Christmas Cookies
+    AxisSpectrum("Background Cookie", "Star of the Cookie Box"),
+    AxisSpectrum("Soft", "Crisp"),
+    // Trash/Treasure
+    AxisSpectrum("No Emotional Attachment", "Emotionally Attached"),
+    AxisSpectrum("Treasure", "Trash"),
     //
     // Christmas Cookies
     // AxisSpectrum("", "Favorite Holiday Cookie"),
     // AxisSpectrum("Soft", "Crisp"),
     // High bar / Low bar
-
-    // AxisSpectrum("Grinch", "Scrooge"),
 
     // AxisSpectrum("Insufficient", "Excessive"),
     // love languages
