@@ -215,7 +215,7 @@ fn arrow_image_node(image_index: usize) -> impl Scene {
     }
 }
 
-const AXIS_SPECTRA: [AxisSpectrum; 244] = [
+const AXIS_SPECTRA: [AxisSpectrum; 248] = [
     // Seasons
     AxisSpectrum("Springy", "Summery"),
     AxisSpectrum("Autumnal", "Wintry"),
@@ -665,6 +665,15 @@ const AXIS_SPECTRA: [AxisSpectrum; 244] = [
     // Trash/Treasure
     AxisSpectrum("No Emotional Attachment", "Emotionally Attached"),
     AxisSpectrum("Treasure", "Trash"),
+    // Appetizers
+    AxisSpectrum("Homemade Hors d'oeuvres", "Upscale Hors d'oeuvres"),
+    AxisSpectrum("Having Seconds", "Avoiding"),
+    // Plants again
+    AxisSpectrum("Shade Dweller", "Direct Sun all of the time"),
+    AxisSpectrum("Water Frequently", "Sparse Watering"),
+    // Holiday Cheer
+    // AxisSpectrum("", ""),
+    // AxisSpectrum("Spreads Holiday Cheer", "Makes you roll your eyes"),
     //
     // Christmas Cookies
     // AxisSpectrum("", "Favorite Holiday Cookie"),
