@@ -31,15 +31,15 @@ bevy = { version = "0.19.1", default-features = false, features = [
   "bevy_settings",
   ] }
 bytemuck = "1.25.2"
-chrono = { version = "0.4.45", default-features = false, features = ["std", "clock", "wasmbind"] }
+chrono = { version = "0.4.46", default-features = false, features = ["std", "clock", "wasmbind"] }
 chrono-tz = { version = "0.10.4", default-features = false, features = ["std"] }
-rand = { version = "0.10.3", default-features = false, features = ["thread_rng"] }
-rand_pcg = { version = "0.10.2", default-features = false }
-serde = "1.0.229"
-serde_json = "1.0.154"
+rand = { version = "0.10.5", default-features = false, features = ["thread_rng"] }
+rand_pcg = { version = "0.10.3", default-features = false }
+serde = "1.0.220"
+serde_json = "1.0.157"
 smol_str = "0.2"
 [target.'cfg(target_arch = "wasm32")'.dependencies]
-getrandom = { version = "0.4.3", default-features = false, features = ["wasm_js"] }
+getrandom = { version = "0.4.4", default-features = false, features = ["wasm_js"] }
 web-sys = { version = "0.3.107", default-features = false, features = [
   "Window",
   "Document",
