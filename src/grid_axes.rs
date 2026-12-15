@@ -215,7 +215,7 @@ fn arrow_image_node(image_index: usize) -> impl Scene {
     }
 }
 
-const AXIS_SPECTRA: [AxisSpectrum; 256] = [
+const AXIS_SPECTRA: [AxisSpectrum; 260] = [
     // Seasons
     AxisSpectrum("Springy", "Summery"),
     AxisSpectrum("Autumnal", "Wintry"),
@@ -683,6 +683,10 @@ const AXIS_SPECTRA: [AxisSpectrum; 256] = [
     // Discussion
     AxisSpectrum("Frequently Discussed", "Rarely Discussed"),
     AxisSpectrum("Should be Discussed More", "Should be Discussed Less"),
+    AxisSpectrum("Energy Efficient", "Resource Intensive"),
+    AxisSpectrum("Valuable", "Frivolous"),
+    AxisSpectrum("Early Bird", "Night Owl"),
+    AxisSpectrum("Planner", "Procrastinator"),
     // AxisSpectrum("Politically Aligned to Cluegiver", "Similar Sense of Humor to Cluegiver"),
     // Holiday Cheer
     // AxisSpectrum("", ""),
