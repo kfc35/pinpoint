@@ -215,7 +215,7 @@ fn arrow_image_node(image_index: usize) -> impl Scene {
     }
 }
 
-const AXIS_SPECTRA: [AxisSpectrum; 260] = [
+const AXIS_SPECTRA: [AxisSpectrum; 264] = [
     // Seasons
     AxisSpectrum("Springy", "Summery"),
     AxisSpectrum("Autumnal", "Wintry"),
@@ -683,10 +683,19 @@ const AXIS_SPECTRA: [AxisSpectrum; 260] = [
     // Discussion
     AxisSpectrum("Frequently Discussed", "Rarely Discussed"),
     AxisSpectrum("Should be Discussed More", "Should be Discussed Less"),
+    // Power
     AxisSpectrum("Energy Efficient", "Resource Intensive"),
     AxisSpectrum("Valuable", "Frivolous"),
+    // Personality
     AxisSpectrum("Early Bird", "Night Owl"),
     AxisSpectrum("Planner", "Procrastinator"),
+    // Mascots
+    AxisSpectrum("Adorable Mascot / Character", "Cool Mascot / Character"),
+    AxisSpectrum("Popular with Women", "Popular with Men"),
+    // Potato Chips
+    AxisSpectrum("Underrated", "Overrated"),
+    AxisSpectrum("Standard Potato Chip Flavor", "Special Potato Chip Flavor"),
+    // AxisSpectrum("Favorite in a Snack Mix", "Least Favorite in a Snack Mix"),
     // AxisSpectrum("Politically Aligned to Cluegiver", "Similar Sense of Humor to Cluegiver"),
     // Holiday Cheer
     // AxisSpectrum("", ""),
