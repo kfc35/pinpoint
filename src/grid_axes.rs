@@ -215,7 +215,7 @@ fn arrow_image_node(image_index: usize) -> impl Scene {
     }
 }
 
-const AXIS_SPECTRA: [AxisSpectrum; 264] = [
+const AXIS_SPECTRA: [AxisSpectrum; 268] = [
     // Seasons
     AxisSpectrum("Springy", "Summery"),
     AxisSpectrum("Autumnal", "Wintry"),
@@ -695,6 +695,12 @@ const AXIS_SPECTRA: [AxisSpectrum; 264] = [
     // Potato Chips
     AxisSpectrum("Underrated", "Overrated"),
     AxisSpectrum("Standard Potato Chip Flavor", "Special Potato Chip Flavor"),
+    // Emotional Topics
+    AxisSpectrum("Sadness Inducing", "Anger Inducing"),
+    AxisSpectrum("Political", "Personal"),
+    //
+    AxisSpectrum("Chewy Cookie", "Crisp Cookie"),
+    AxisSpectrum("Could eat multiple", "Just one is enough"),
     // AxisSpectrum("Favorite in a Snack Mix", "Least Favorite in a Snack Mix"),
     // AxisSpectrum("Politically Aligned to Cluegiver", "Similar Sense of Humor to Cluegiver"),
     // Holiday Cheer
