@@ -215,7 +215,7 @@ fn arrow_image_node(image_index: usize) -> impl Scene {
     }
 }
 
-const AXIS_SPECTRA: [AxisSpectrum; 268] = [
+const AXIS_SPECTRA: [AxisSpectrum; 272] = [
     // Seasons
     AxisSpectrum("Springy", "Summery"),
     AxisSpectrum("Autumnal", "Wintry"),
@@ -698,9 +698,15 @@ const AXIS_SPECTRA: [AxisSpectrum; 268] = [
     // Emotional Topics
     AxisSpectrum("Sadness Inducing", "Anger Inducing"),
     AxisSpectrum("Political", "Personal"),
-    //
+    // Cookies
     AxisSpectrum("Chewy Cookie", "Crisp Cookie"),
     AxisSpectrum("Could eat multiple", "Just one is enough"),
+    //
+    AxisSpectrum("For a Junk Journal", "For a Scrap Book"),
+    AxisSpectrum("Visually Striking", "Informational"),
+    // Insufficient / Excessive
+    AxisSpectrum("Insufficient", "Excessive"),
+    AxisSpectrum("Broadly Agreed", "Hot Take"),
     // AxisSpectrum("Favorite in a Snack Mix", "Least Favorite in a Snack Mix"),
     // AxisSpectrum("Politically Aligned to Cluegiver", "Similar Sense of Humor to Cluegiver"),
     // Holiday Cheer
