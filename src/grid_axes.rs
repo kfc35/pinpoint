@@ -215,7 +215,7 @@ fn arrow_image_node(image_index: usize) -> impl Scene {
     }
 }
 
-const AXIS_SPECTRA: [AxisSpectrum; 288] = [
+const AXIS_SPECTRA: [AxisSpectrum; 292] = [
     // Seasons
     AxisSpectrum("Springy", "Summery"),
     AxisSpectrum("Autumnal", "Wintry"),
@@ -734,6 +734,12 @@ const AXIS_SPECTRA: [AxisSpectrum; 288] = [
         "Take With You Into New Year",
         "Getting Rid Of In The New Year",
     ),
+    // Year Recap
+    AxisSpectrum("Best of the Year", "Worst of the Year"),
+    AxisSpectrum("Has Consensus", "Debatable"),
+    // New Years Forgetting
+    AxisSpectrum("Will Be Forgotten", "Will be Remembered"),
+    AxisSpectrum("Featured on the News", "No Media Coverage"),
     // AxisSpectrum("Favorite in a Snack Mix", "Least Favorite in a Snack Mix"),
     // AxisSpectrum("Politically Aligned to Cluegiver", "Similar Sense of Humor to Cluegiver"),
     // Holiday Cheer
