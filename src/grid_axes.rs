@@ -215,7 +215,7 @@ fn arrow_image_node(image_index: usize) -> impl Scene {
     }
 }
 
-const AXIS_SPECTRA: [AxisSpectrum; 292] = [
+const AXIS_SPECTRA: [AxisSpectrum; 296] = [
     // Seasons
     AxisSpectrum("Springy", "Summery"),
     AxisSpectrum("Autumnal", "Wintry"),
@@ -740,6 +740,12 @@ const AXIS_SPECTRA: [AxisSpectrum; 292] = [
     // New Years Forgetting
     AxisSpectrum("Will Be Forgotten", "Will be Remembered"),
     AxisSpectrum("Featured on the News", "No Media Coverage"),
+    // Problems
+    AxisSpectrum("Arts", "Sciences"),
+    AxisSpectrum("Only adults can do/solve it", "A child can do/solve it"),
+    // Hat / Bumper Sticker
+    AxisSpectrum("Cool", "Cheugy"),
+    AxisSpectrum("Wear it on a hat", "Stick it as a sticker"),
     // AxisSpectrum("Favorite in a Snack Mix", "Least Favorite in a Snack Mix"),
     // AxisSpectrum("Politically Aligned to Cluegiver", "Similar Sense of Humor to Cluegiver"),
     // Holiday Cheer
